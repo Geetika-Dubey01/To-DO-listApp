@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Intermediate Web Dev Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Web Development Intermediate Tasks</h1>
+  </header>
+
+  <!-- Responsive Layout -->
+  <section class="grid-layout">
+  <a href="https://geetika-dubey01.github.io/My_Portfolio/" class="box"> My Portfolio </a>
+
+<a href="https://geetika-dubey01.github.io/Cine_Geet/" class="box"> CineGeet </a>
+
+<a href="https://geetika-dubey01.github.io/Lexyatra_Legal/" class="box"> LexYatra Legal </a>
+
+<a href="about.html" class="box"> About Project </a>
+
+
+  </section>
+
+  <!-- To-Do List App -->
+  <section class="todo-app">
+    <h2>To-Do List</h2>
+    <textarea type="text" id="taskInput" placeholder="Enter a task"></textarea>
+    <button onclick="addTask()">Add Task</button>
+    <ul id="taskList"></ul>
+  </section>
+
+  <!-- React App Mount -->
+  <section class="react-app">
+    <h2>React Calculator</h2>
+    <div id="root"></div>
+  </section>
+
+  <script src="script.js"></script>
+  <!-- React + Babel CDN -->
+  <script src="https://unpkg.com/react@17/umd/react.development.js"></script>
+  <script src="https://unpkg.com/react-dom@17/umd/react-dom.development.js"></script>
+  <script src="https://unpkg.com/babel-standalone@6/babel.min.js"></script>
+  <script type="text/babel" src="reactApp.js"></script>
+
+  <footer>
+<p>© 2026 Web Development Projects | Created by Geetika</p>
+</footer>
+
+</body>
+</html>

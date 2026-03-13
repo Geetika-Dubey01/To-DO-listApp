@@ -1,0 +1,195 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #4e73df, #1cc88a);
+  min-height: 100vh;
+
+}
+
+header {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+/* Responsive Grid Layout */
+.grid-layout {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  padding: 20px;
+}
+
+.box {
+  background: #f4f4f4;
+  padding: 20px;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+/* To-Do App */
+.todo-app {
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  margin: 40px auto;
+  width:90%;
+  max-width: 800px;
+  min-height:450px;
+  text-align:center;
+}
+
+.todo-app input {
+  padding: 14px;
+  width: 80%;
+  font-size:18px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: 0.3s;
+
+}
+.todo-app input:focus {
+  border-color: #4e73df;
+  box-shadow: 0 0 5px rgba(78, 115, 223, 0.4);
+}
+
+
+.todo-app button {
+  padding: 14px 18px;
+  margin-left: 10px;
+  border-radius: 6px;
+  transition: 0.3s;
+  border:none;
+  background:#1cc88a;
+  color:white;
+  font-size:15px;
+  cursor:pointer;
+}
+.todo-app button:hover {
+  opacity: 0.85;
+  transform: scale(1.05);
+}
+
+
+.todo-app ul {
+  list-style: none;
+  padding: 0;
+}
+
+.todo-app li {
+  background: #eee;
+  margin: 5px 0;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 6px;
+  transition: 0.3s;
+
+}
+.todo-app li:hover {
+  background: #d4edda;
+}
+
+
+
+.completed {
+  text-decoration: line-through;
+  color: #888;
+  font-style: italic;
+}
+li button:nth-of-type(2) {
+  background: #ff9800; /* Orange for edit */
+  color: white;
+}
+
+.todo-container{
+   width: 800px;      /* pehle shayad 300px ya 350px hoga */
+   padding: 30px;
+   margin: auto;
+   background: white;
+   border-radius: 10px;
+   box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.todo-container input{
+   width: 70%;
+   padding: 10px;
+   font-size: 16px;
+}
+#taskInput{
+    width: 500px;
+    height: 250px;
+    padding: 15px;
+    font-size: 18px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+body{
+margin:0;
+font-family: Arial, sans-serif;
+
+background: linear-gradient(
+to right,
+#3a6fb0,
+#3fb39b
+);
+
+min-height:100vh;
+}
+
+@media (max-width:768px){
+
+.grid-layout{
+grid-template-columns:1fr 1fr;
+gap:15px;
+}
+
+.box{
+padding:15px;
+font-size:14px;
+}
+
+}
+@media (max-width:480px){
+
+.grid-layout{
+grid-template-columns:1fr;
+}
+
+.box{
+width:90%;
+margin:auto;
+}
+
+textarea{
+width:100%;
+}
+
+}
+@media (max-width:480px){
+
+.gallery{
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+.gallery-item{
+width:90%;
+margin:auto;
+}
+
+}
+.weather-container{
+max-width:700px;
+margin:60px auto;
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
